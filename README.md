@@ -1,2 +1,4 @@
 # vscode-git-practice
-Testing public github site performance
+Testing my local VS Code workflow on Rocky Linux!
+- Cloned from GitHub
+- Created a feature branch
